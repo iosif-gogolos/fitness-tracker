@@ -3,6 +3,8 @@ import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  // Important: This matches your repository name on GitHub
+  base: '/fitness-tracker/', 
   plugins: [
     react(),
     VitePWA({
@@ -14,7 +16,7 @@ export default defineConfig({
         display: "standalone",
         background_color: "#ffffff",
         theme_color: "#000000",
-        icons: []
+        icons: [] // Reminder: Add icons here later for mobile install!
       }
     })
   ]
